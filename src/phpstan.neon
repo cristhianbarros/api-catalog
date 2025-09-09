@@ -1,0 +1,17 @@
+includes:
+  - vendor/larastan/larastan/extension.neon
+
+parameters:
+  paths:
+    - app
+    - tests
+  level: max
+  
+  # Recomendadas y soportadas ampliamente
+  treatPhpDocTypesAsCertain: false
+  reportUnmatchedIgnoredErrors: true
+  checkMissingTypehints: true
+  excludePaths:
+    - %currentWorkingDirectory%/bootstrap/*
+    - %currentWorkingDirectory%/storage/*
+    - %currentWorkingDirectory%/vendor/*
